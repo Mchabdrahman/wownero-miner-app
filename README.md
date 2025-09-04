@@ -1,0 +1,1 @@
+# wownero-miner-app
